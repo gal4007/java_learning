@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="recursion">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/ForLab2 21.0.9jdk/src/recursion/num0.zip!/" />
+      <root url="jar://$PROJECT_DIR$/ForLab2 21.0.9jdk/src/recursion/num4.zip!/" />
+      <root url="jar://$PROJECT_DIR$/ForLab2 21.0.9jdk/src/recursion/num3.zip!/" />
+      <root url="jar://$PROJECT_DIR$/ForLab2 21.0.9jdk/src/recursion/num1.zip!/" />
+      <root url="jar://$PROJECT_DIR$/ForLab2 21.0.9jdk/src/recursion/num2.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

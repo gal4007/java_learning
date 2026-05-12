@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/ForLab2 21.0.9jdk/ForLab2 21.0.9jdk.iml" filepath="$PROJECT_DIR$/ForLab2 21.0.9jdk/ForLab2 21.0.9jdk.iml" />
+      <module fileurl="file://$PROJECT_DIR$/OOPNUM6/OOPNUM6.iml" filepath="$PROJECT_DIR$/OOPNUM6/OOPNUM6.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Програмирование.iml" filepath="$PROJECT_DIR$/.idea/Програмирование.iml" />
+    </modules>
+  </component>
+</project>

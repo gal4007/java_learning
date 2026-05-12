@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="binArray2">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/ForLab2 21.0.9jdk/src/binArray/num4.zip!/" />
+      <root url="jar://$PROJECT_DIR$/ForLab2 21.0.9jdk/src/binArray/num3.zip!/" />
+      <root url="jar://$PROJECT_DIR$/ForLab2 21.0.9jdk/src/binArray/num1.zip!/" />
+      <root url="jar://$PROJECT_DIR$/ForLab2 21.0.9jdk/src/binArray/num2.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
